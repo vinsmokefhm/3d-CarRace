@@ -1,0 +1,27 @@
+# Build output (Eclipse ADT style)
+bin/
+gen/
+obj/
+
+# Compiled
+*.class
+*.apk
+*.ap_
+*.dex
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Local config yang beda per komputer
+local.properties
+proguard/
+
+# IDE lain
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
